@@ -65,7 +65,7 @@ insert into public.produtos (id, categoria, nome, preco, tipo, foto, ingrediente
   ('porcao-batata-p', 'porcoes', 'Batata frita P', 16.99, 'porcao', null, '{}'::text[], 47, '{"base":"","nota":"","inclui":["Batata frita para 1 pessoa"],"sabor":false,"escolheRefri":false}'::jsonb),
   ('porcao-batata', 'porcoes', 'Porção de batata turbinada', 44.99, 'porcao', null, '{}'::text[], 48, '{"base":"","nota":"","inclui":["500 g de batata frita","Cheddar cremoso","Bacon","Requeijão","Calabresa","Alho-poró"],"sabor":false,"escolheRefri":false}'::jsonb),
   ('porcao-onion', 'porcoes', 'Porção de onion', 16.99, 'porcao', null, '{}'::text[], 49, '{"base":"","nota":"","inclui":["6 onion rings"],"sabor":false,"escolheRefri":false}'::jsonb),
-  ('refri-lata', 'bebidas', 'Refrigerante lata', 10.99, 'bebida', null, '{}'::text[], 50, '{"base":"","nota":"","inclui":[],"sabor":true,"escolheRefri":false}'::jsonb),
+  ('refri-lata', 'bebidas', 'Refrigerante lata', 9.00, 'bebida', null, '{}'::text[], 50, '{"base":"","nota":"","inclui":[],"sabor":true,"escolheRefri":false}'::jsonb),
   ('refri-600', 'bebidas', 'Refrigerante 600 ml', 12.99, 'bebida', null, '{}'::text[], 51, '{"base":"","nota":"","inclui":[],"sabor":true,"escolheRefri":false}'::jsonb),
   ('refri-1l', 'bebidas', 'Refrigerante 1 litro', 14.99, 'bebida', null, '{}'::text[], 52, '{"base":"","nota":"","inclui":[],"sabor":true,"escolheRefri":false}'::jsonb),
   ('refri-dolly', 'bebidas', 'Refrigerante Dolly', 4.99, 'bebida', null, '{}'::text[], 53, '{"base":"","nota":"","inclui":[],"sabor":true,"escolheRefri":false}'::jsonb),

@@ -10,6 +10,8 @@ Fonte: conversa de WhatsApp com Cauan Oliveira, de 06 a 12/10/2026, exportada em
 
 **Atualização de 23/11/2026 (acompanhamentos e combo):** a sacola ganhou a faixa "Acompanhamentos" (batata, onion e bebidas com o + de um toque). Preços com margem, a partir dos custos do Cauan, aprovados pelo usuário: **Batata frita P** (nova; custo 7,00) R$ 16,99; **Porção de onion** (7,00) R$ 16,99; **Porção de batata turbinada** (20,00) R$ 44,99; **Refrigerante lata** (4,50) R$ 10,99 (o dono tinha mandado 9,99). O **"vira combo"** passa de +R$ 14,90 para **+R$ 14,99** (batata 140 g + lata custam 11,50: sobram 3,49). Banco por `supabase/ajustar-acompanhamentos-2026-11-23.sql`. Peso da batata P a confirmar com o dono. A 99Food não mudou.
 
+**Atualização de 04/12/2026:** **Refrigerante lata** de R$ 10,99 para **R$ 9,00** a pedido do usuário (valor redondo, fora da regra do ,99; custo 4,50). Banco por `supabase/ajustar-lata-2026-12-04.sql`. O "vira combo" segue +R$ 14,99. A 99Food não mudou.
+
 ## Loja
 
 | Item | Valor |

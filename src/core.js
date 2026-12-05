@@ -125,7 +125,7 @@
         { id: 'porcao-onion', nome: 'Porção de onion', preco: 16.99, tipo: 'porcao', inclui: ['6 onion rings'] }
       ] },
       { id: 'bebidas', label: 'Bebidas', icone: 'lata', desc: 'Geladas', itens: [
-        { id: 'refri-lata', nome: 'Refrigerante lata', preco: 10.99, tipo: 'bebida', sabor: true },
+        { id: 'refri-lata', nome: 'Refrigerante lata', preco: 9.00, tipo: 'bebida', sabor: true },
         { id: 'refri-600', nome: 'Refrigerante 600 ml', preco: 12.99, tipo: 'bebida', sabor: true },
         { id: 'refri-1l', nome: 'Refrigerante 1 litro', preco: 14.99, tipo: 'bebida', sabor: true },
         { id: 'refri-dolly', nome: 'Refrigerante Dolly', preco: 4.99, tipo: 'bebida', sabor: true },
